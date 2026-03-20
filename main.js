@@ -1,4 +1,4 @@
-// Rama "main"
-function saludo(nombre, edad) {
-console.log(`Hola ${nombre}, tienes ${edad} años.`);
+// Rama "conflicto"
+function saludo(nombre, mensaje, hora) {
+console.log(`${mensaje}, ${nombre}. Son las ${hora}.`);
 }
